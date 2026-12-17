@@ -69,6 +69,8 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
+  "www.redboxtools.com:2087",
+  "neko.cloudflaree.eu.org:2053",
     "mfa.gov.ua:443",
     "saas.sin.fan:443",
     "store.ubi.com:443",
